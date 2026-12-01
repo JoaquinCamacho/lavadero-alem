@@ -39,9 +39,8 @@ onMounted(() => {
             </div>
         </div>
 
-        <div class="mx-4 py-2 h-100 lg:mx-auto lg:max-w-4xl rounded-lg bg-white/10 px-5">
-            
-            <video src="../assets/images/videoHero.mp4" autoplay muted loop playsinline  class="w-full h-full rounded-lg "></video>
+        <div class="mx-4 mt-10 overflow-hidden rounded-2xl border border-green-200/40 shadow-lg shadow-green-500/20 lg:mx-auto lg:max-w-4xl">
+            <video src="../assets/images/videoHero.mp4" autoplay muted loop playsinline class="aspect-video w-full object-cover"></video>
         </div>
         
     </section>
