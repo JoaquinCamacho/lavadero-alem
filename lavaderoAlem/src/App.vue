@@ -2,6 +2,7 @@
 import NavBar from './components/NavBar.vue';
 import HomeView from './components/Home.vue';
 import QueHacemosView from './components/QueHacemos.vue';
+import MejorarAuto from './components/MejorarAuto.vue';
 </script>
 
 <template>
@@ -10,6 +11,7 @@ import QueHacemosView from './components/QueHacemos.vue';
         <NavBar/>
         <HomeView/>
         <QueHacemosView/>
+        <MejorarAuto/>
     </div>
 
 
