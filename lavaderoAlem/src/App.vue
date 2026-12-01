@@ -3,6 +3,7 @@ import NavBar from './components/NavBar.vue';
 import HomeView from './components/Home.vue';
 import QueHacemosView from './components/QueHacemos.vue';
 import MejorarAuto from './components/MejorarAuto.vue';
+import Packs from './components/Packs.vue';
 </script>
 
 <template>
@@ -12,6 +13,7 @@ import MejorarAuto from './components/MejorarAuto.vue';
         <HomeView/>
         <QueHacemosView/>
         <MejorarAuto/>
+        <Packs/>
     </div>
 
 
