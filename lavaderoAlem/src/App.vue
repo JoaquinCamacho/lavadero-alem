@@ -1,6 +1,7 @@
 <script setup>
 import NavBar from './components/NavBar.vue';
-import HomeView from './views/HomeView.vue';
+import HomeView from './components/Home.vue';
+import QueHacemosView from './components/QueHacemos.vue';
 </script>
 
 <template>
@@ -8,6 +9,7 @@ import HomeView from './views/HomeView.vue';
     <div class="min-h-screen bg-neutral-950 text-white">
         <NavBar/>
         <HomeView/>
+        <QueHacemosView/>
     </div>
 
 
