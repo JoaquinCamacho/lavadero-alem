@@ -15,3 +15,12 @@
 html {
     scroll-behavior: smooth;
 }
+
+@keyframes brillo-oro {
+  0%, 100% { box-shadow: 0 0 12px rgba(251, 191, 36, 0.35); }
+  50%      { box-shadow: 0 0 30px rgba(251, 191, 36, 0.75); }
+}
+
+.brillo-oro {
+  animation: brillo-oro 2.5s ease-in-out infinite;
+}
