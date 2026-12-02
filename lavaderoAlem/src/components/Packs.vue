@@ -1,58 +1,6 @@
 <script setup>
 import { Check } from '@lucide/vue'
-
-const packs = [
-    {servicio:'Bronce',
-        items:[
-            'Detallado interior y exterior',
-            'Detallado de llantas',
-            'Limpieza de tapizados',
-            'Repasada de motor',
-            'Acondicionado interior y exterior',
-            'Aplicacion de cera liquida'
-        ]
-    },
-    {
-        servicio:'Plata',
-            items:[
-
-            'Detallado interior y exterior',
-            'Detallado de llantas',
-            'Acondicionado interior y exterior',
-            'Repasada de motor',
-            'Descontaminado de exterior',
-            'Pulido de opticas',
-            'Abrillantado de carroceria (hasta 4 meses)',
-            'Aplicacion de cera liquida'
-        ]
-    },
-    {
-        servicio:'Oro',
-            items:[
-            
-                'Detallado de interior y exterior',
-                'Detallado de llantas',
-                'Acondicionado interior y exterior',
-                'Repasada de motor',
-                'Pulido de opticas',
-                'Correccion de pintura (3 pasos)',
-                'Aplicacion de cera liquida'
-    ]
-    },
-    {
-        servicio:'Mantenimiento',
-        destacado: true,
-            items:[
-                'Aspirado y perfumado',
-                'Detallado con APC',
-                'Acondicionado de plasticos y alfombras',
-                'Lavado de carrocería al detalle',
-                'Encerado completo',
-                'Acondicionado de plasticos',
-                'Revitalización de cubiertas'
-            ]
-    }
-]
+import {packs} from '../data/packs.js'
 
 </script>
 
@@ -69,7 +17,7 @@ const packs = [
 
                     <div class="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
 
-                        <div v-for="pack in packs" :key="pack.servicio" :class="pack.destacado ? 'border-2 border-amber-400 brillo-oro lg:hover:-translate-y-2' : 'border border-white/10 lg:hover:-translate-y-2 lg:hover:border-green-400 lg:hover:shadow-xl lg:hover:shadow-green-500/30'" class="group relative flex flex-col rounded-2xl bg-white/5 p-6 transition duration-300">
+                        <div v-for="pack in packs" :key="pack.servicio" :id="pack.servicio.toLowerCase()" :class="pack.destacado ? 'border-2 border-amber-400 brillo-oro lg:hover:-translate-y-2' : 'border border-white/10 lg:hover:-translate-y-2 lg:hover:border-green-400 lg:hover:shadow-xl lg:hover:shadow-green-500/30'" class="group relative flex flex-col rounded-2xl bg-white/5 p-6 transition duration-300">
                                 <span
                                     v-if="pack.destacado"
                                     class="titulo absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-amber-400 px-4 py-1 text-xs font-bold text-black"
