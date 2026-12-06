@@ -4,6 +4,7 @@ import HomeView from './components/Home.vue';
 import QueHacemosView from './components/QueHacemos.vue';
 import MejorarAuto from './components/MejorarAuto.vue';
 import Packs from './components/Packs.vue';
+import Testimonios from './components/Testimonios.vue';
 </script>
 
 <template>
@@ -14,6 +15,7 @@ import Packs from './components/Packs.vue';
         <QueHacemosView/>
         <MejorarAuto/>
         <Packs/>
+        <Testimonios/>
     </div>
 
 
