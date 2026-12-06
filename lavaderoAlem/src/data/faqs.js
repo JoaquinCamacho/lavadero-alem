@@ -1,4 +1,4 @@
-const faqs = [
+export const faqs = [
     {
         pregunta: '¿Cómo reservo un turno?',
         respuesta: 'Por WhatsApp. Nos contás qué auto tenés y qué pack te interesa, y coordinamos día y horario.',
