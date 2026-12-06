@@ -6,6 +6,7 @@ import MejorarAuto from './components/MejorarAuto.vue';
 import Packs from './components/Packs.vue';
 import Testimonios from './components/Testimonios.vue';
 import Faqs from './components/Faqs.vue';
+import Footer from './components/Footer.vue';
 </script>
 
 <template>
@@ -18,6 +19,7 @@ import Faqs from './components/Faqs.vue';
         <Packs/>
         <Testimonios/>
         <Faqs/>
+        <Footer/>
     </div>
 
 
