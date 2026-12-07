@@ -22,17 +22,17 @@
             <a class="titulo p-3 rounded-lg text-black bg-green-500 w-fit  mt-4 lg:mt-0 lg:self-auto transition duration-300 lg:hover:bg-green-400 lg:hover:scale-105 lg:hover:shadow-lg lg:hover:shadow-green-500/50 lg:text-lg lg:hover:cursor-pointer">Escribir por WhatsApp</a>
 
             <div class="flex items-center justify-center gap-10">
-                    <a href="" class="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 transition duration-300 lg:hover:-translate-y-1 lg:hover:border-green-400 lg:hover:shadow-lg lg:hover:shadow-green-500/30">
+                    <a href="https://www.instagram.com/lavaautos.alem/" target="_blank" class="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 transition duration-300 lg:hover:-translate-y-1 lg:hover:border-green-400 lg:hover:shadow-lg lg:hover:shadow-green-500/30">
                         <img src="../assets/images/instagram.png" alt="Instagram" class="h-6 w-6 object-contain">
                     </a>
-                    <a href="" class="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 transition duration-300 lg:hover:-translate-y-1 lg:hover:border-green-400 lg:hover:shadow-lg lg:hover:shadow-green-500/30">
+                    <a href="https://www.tiktok.com/@lavaautos.alem" target="_blank" class="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 transition duration-300 lg:hover:-translate-y-1 lg:hover:border-green-400 lg:hover:shadow-lg lg:hover:shadow-green-500/30">
                         <img src="../assets/images/tik-tok.png" alt="TikTok" class="h-6 w-6 object-contain">
                     </a>
             </div>
         </div>
 
-        <div class="mx-auto mt-8 flex max-w-6xl flex-col items-center gap-1 px-4 text-xs text-white/40 lg:flex-row lg:justify-between">
-            <p>Hecho por <a href="" class="hover:text-green-400">JoaquinCamacho</a></p>
+        <div class="mx-auto mt-8 flex max-w-6xl flex-col items-center gap-1 px-4 text-xs text-white/40 lg:flex-row lg:justify-center">
+            <p>Hecho por <a href="https://www.instagram.com/joacocamachoo" target="_blank" class="hover:text-green-400">JoaquinCamacho</a></p>
         </div>
 
 

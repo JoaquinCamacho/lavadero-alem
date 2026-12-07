@@ -1,6 +1,7 @@
 export const packs = [
   {
     servicio: "Bronce",
+    wsp:'https://wa.me/5491154139603?text=Hola!%20Quiero%20consultar%20por%20el%20Pack%20Bronce',
     resumen: "Detallado completo de mantenimiento, interior y exterior.",
     descripcion:
       "Un buen punto de partida: limpiamos a fondo el interior y el exterior, cuidamos llantas y tapizados y cerramos con una cera líquida que protege la pintura.",
@@ -25,6 +26,7 @@ export const packs = [
   },
   {
     servicio: "Plata",
+    wsp:'https://wa.me/5491154139603?text=Hola!%20Quiero%20consultar%20por%20el%20Pack%20Plata',
     resumen: "Detallado completo con descontaminado y abrillantado.",
     descripcion:
       "Además del detallado completo, quitamos la suciedad adherida a la pintura y abrillantamos la carrocería, para que el brillo dure hasta 4 meses.",
@@ -51,6 +53,7 @@ export const packs = [
   },
   {
     servicio: "Oro",
+    wsp:'https://wa.me/5491154139603?text=Hola!%20Quiero%20consultar%20por%20el%20Pack%20Oro',
     resumen: "Corrección de pintura en 3 pasos y detallado completo.",
     descripcion:
       "El pack para recuperar la pintura: la corregimos en 3 pasos para eliminar marcas, rayas finas y opacidad, y lo combinamos con el detallado completo del auto.",
@@ -76,6 +79,7 @@ export const packs = [
   },
   {
     servicio: "Mantenimiento",
+    wsp:'https://wa.me/5491154139603?text=Hola!%20Quiero%20consultar%20por%20el%20Pack%20Mantenimiento',
     destacado: true,
     resumen: "Lavado al detalle para mantener tu auto impecable.",
     descripcion:
@@ -102,6 +106,7 @@ export const packs = [
   },
     {
     servicio: "Opticas",
+    wsp:'https://wa.me/5491154139603?text=Hola!%20Quiero%20consultar%20por%20el%20Pack%20Opticas',
     resumen: "Mantenimiento completo más pulido de ópticas.",
     descripcion:
       "Incluye todo el pack de Mantenimiento y además pulimos las ópticas para eliminar el amarillamiento y devolverles la transparencia. Mejora el aspecto del frente del auto y la visibilidad al conducir.",
@@ -128,6 +133,7 @@ export const packs = [
   },
   {
     servicio: "Personalizado",
+    wsp:'https://wa.me/5491154139603?text=Hola!%20Quiero%20armar%20un%20pack%20personalizado',
     resumen: "Armamos el pack a tu medida.",
     descripcion:
       "Si ninguno de los packs encaja con lo que buscás, lo armamos juntos. Nos contás qué necesita tu auto y qué presupuesto tenés, y combinamos los servicios que más te convengan.",

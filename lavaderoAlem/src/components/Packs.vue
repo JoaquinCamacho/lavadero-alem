@@ -40,7 +40,7 @@ import {packs} from '../data/packs.js'
                         </ul>
 
                         <a
-                            :href="wsp"
+                            :href="pack.wsp"
                             target="_blank"
                             rel="noopener"
                             class="titulo relative mt-6 rounded-lg bg-green-500 p-3 text-center font-semibold text-black transition duration-300 hover:bg-green-400"
