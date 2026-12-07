@@ -35,7 +35,7 @@ const wsp = "https://wa.me/5491154139603?text=Hola!%20Quiero%20reservar%20un%20t
         </div>
 
         <div class="mx-4 mt-10 overflow-hidden rounded-2xl border border-green-200/40 shadow-lg shadow-green-500/20 lg:mx-auto lg:max-w-4xl">
-            <video src="../assets/images/videoHero.mp4" autoplay muted loop playsinline class="aspect-video w-full object-cover"></video>
+            <video src="../assets/images/videoHero-smaller.mp4" autoplay muted loop playsinline class="aspect-video w-full object-cover"></video>
         </div>
         
     </section>
