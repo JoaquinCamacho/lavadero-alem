@@ -32,7 +32,7 @@
         </div>
 
         <div class="mx-auto mt-8 flex max-w-6xl flex-col items-center gap-1 px-4 text-xs text-white/40 lg:flex-row lg:justify-between">
-            <p>Hecho por <a href="#" class="hover:text-green-400">JoaquinCamacho</a></p>
+            <p>Hecho por <a href="" class="hover:text-green-400">JoaquinCamacho</a></p>
         </div>
 
 

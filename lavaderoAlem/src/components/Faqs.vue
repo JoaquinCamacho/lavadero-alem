@@ -17,7 +17,7 @@ const alternar = (i) =>{
 
 <template>
 
-    <section class="min-h-screen bg-neutral-950">
+    <section class="bg-neutral-950 bg-[radial-gradient(800px_400px_at_50%_0%,rgba(34,197,94,0.18),transparent)] py-20 text-white">
 
         <div class="flex flex-col mx-auto justify-center text-center items-center gap-5 px-4">
             <h2 class="titulo text-center text-3xl font-extrabold lg:text-5xl">Preguntas frecuentes</h2>

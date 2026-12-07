@@ -1,13 +1,8 @@
 <script setup>
-import { ref, onMounted } from 'vue'
 
 const wsp = "https://wa.me/5491154139603?text=Hola!%20Quiero%20reservar%20un%20turno"
 
-const videoHero = ref(null)
 
-onMounted(() => {
-    videoHero.value.playbackRate = 2
-})
 
 </script>
 
