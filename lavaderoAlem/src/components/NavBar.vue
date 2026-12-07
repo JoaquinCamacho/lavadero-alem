@@ -1,6 +1,7 @@
 <script setup>
 import { Menu, X } from '@lucide/vue';
 import { ref } from 'vue';
+const wsp = "https://wa.me/5491154139603?text=Hola!%20Quiero%20reservar%20un%20turno"
 
 
 const abierto = ref(false)
@@ -18,7 +19,7 @@ const links = [
     <nav class="flex flex-wrap justify-between px-4 py-4 bg-zinc-900/90 backdrop-blur items-center border-b border-green-500/30 shadow-md shadow-green-500/20 fixed top-0 w-full z-50">
 
 
-        <img src="../assets/images/logo.jpeg" alt="Logo" class="rounded-full h-16 w-16 lg:h-20 lg:w-20" />
+        <a href="#"><img src="../assets/images/logo.jpeg" alt="Logo" class="rounded-full h-16 w-16 lg:h-20 lg:w-20" /></a>
 
     <button class="lg:hidden" aria-label="Abrir menú" @click="abierto = !abierto">
 
@@ -41,7 +42,7 @@ const links = [
             </div>
 
             
-            <a href="" class="titulo p-3 rounded-lg text-black bg-green-500 w-fit self-end mt-4 lg:mt-0 lg:self-auto transition duration-300 lg:hover:bg-green-400 lg:hover:scale-105 lg:hover:shadow-lg lg:hover:shadow-green-500/50">Escribinos!</a>
+            <a :href="wsp" target="_blank" class="titulo p-3 rounded-lg text-black bg-green-500 w-fit self-end mt-4 lg:mt-0 lg:self-auto transition duration-300 lg:hover:bg-green-400 lg:hover:scale-105 lg:hover:shadow-lg lg:hover:shadow-green-500/50">Escribinos!</a>
         </div>
 
     </nav>
