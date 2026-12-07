@@ -7,7 +7,9 @@ const servicios =ref([
     { titulo: 'Recuperar el brillo de mi auto', subtitulo: 'La pintura se ve opaca o apagada.',paquete:packs[1],estado:false },
     { titulo: 'Auto 0KM', subtitulo: 'Protegelo desde el primer día.',paquete:packs[2],estado:false },
     { titulo: 'Quiero vender el auto', subtitulo: 'Que se vea impecable para venderlo mejor.',paquete:packs[0],estado:false },
-    { titulo: 'Mantenimiento de auto', subtitulo: 'Un lavado completo todos los meses.',paquete:packs[3],estado:false }
+    { titulo: 'Mantenimiento de auto', subtitulo: 'Un lavado completo todos los meses.',paquete:packs[3],estado:false },
+    {titulo: 'Las ópticas están amarillentas', subtitulo: 'Los faros se ven opacos y sin transparencia.',paquete:packs[4],estado:false},
+    {titulo:'Personalizado',subtitulo:'Buscas algo mas asemejado a lo tuyo', paquete:packs[5],estado:false}
 ])
 
 const buscarServicio = (nombre) => packs.find((pack)=>pack.servicio === nombre)

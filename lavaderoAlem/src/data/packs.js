@@ -100,4 +100,52 @@ export const packs = [
       "Revitalización de cubiertas",
     ],
   },
+    {
+    servicio: "Opticas",
+    resumen: "Mantenimiento completo más pulido de ópticas.",
+    descripcion:
+      "Incluye todo el pack de Mantenimiento y además pulimos las ópticas para eliminar el amarillamiento y devolverles la transparencia. Mejora el aspecto del frente del auto y la visibilidad al conducir.",
+    pasos: [
+      "Aspirado, perfumado y limpieza de interior",
+      "Lavado de carrocería al detalle",
+      "Pulido de ópticas y encerado completo",
+    ],
+    recomendado: [
+      "Tus faros se ven amarillentos u opacos",
+      "Querés mejorar la visibilidad de noche",
+      "Querés un mantenimiento completo con un plus",
+    ],
+    items: [
+      "Aspirado y perfumado",
+      "Detallado con APC",
+      "Acondicionado de plasticos y alfombras",
+      "Lavado de carrocería al detalle",
+      "Pulido de opticas",
+      "Encerado completo",
+      "Acondicionado de plasticos",
+      "Revitalización de cubiertas",
+    ],
+  },
+  {
+    servicio: "Personalizado",
+    resumen: "Armamos el pack a tu medida.",
+    descripcion:
+      "Si ninguno de los packs encaja con lo que buscás, lo armamos juntos. Nos contás qué necesita tu auto y qué presupuesto tenés, y combinamos los servicios que más te convengan.",
+    pasos: [
+      "Nos contás qué querés mejorar de tu auto",
+      "Evaluamos el estado y te recomendamos los servicios",
+      "Te pasamos el valor y coordinamos el turno",
+    ],
+    recomendado: [
+      "Buscás un servicio puntual (solo interior, solo pulido, etc.)",
+      "Los packs no se ajustan a lo que necesitás",
+      "Querés combinar servicios de distintos packs",
+    ],
+    items: [
+      "Servicios a elección",
+      "Evaluación previa del auto",
+      "Recomendación según tu presupuesto",
+      "Valor a medida",
+    ],
+  },
 ];
