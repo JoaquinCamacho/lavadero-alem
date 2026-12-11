@@ -152,6 +152,8 @@ export const packs = [
       "Evaluación previa del auto",
       "Recomendación según tu presupuesto",
       "Valor a medida",
+      "Revitalización de cueros",
+      "Repasada de motor"
     ],
   },
 ];
