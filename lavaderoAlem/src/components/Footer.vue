@@ -1,4 +1,7 @@
 <script setup>
+
+const wsp = "https://wa.me/5491154139603?text=Hola!%20Quiero%20reservar%20un%20turno"
+
 </script>
 
 <template>
@@ -19,7 +22,7 @@
             
             <h2 class="titulo text-4xl font-extrabold lg:text-7xl">Dejá tu auto como nuevo</h2>
             <p class="texto mx-auto max-w-xl text-lg text-white/60 lg:text-2xl">Escribinos con tu modelo y el pack que querés. Te confirmamos turno y valor sin compromiso</p>
-            <a class="titulo p-3 rounded-lg text-black bg-green-500 w-fit  mt-4 lg:mt-0 lg:self-auto transition duration-300 lg:hover:bg-green-400 lg:hover:scale-105 lg:hover:shadow-lg lg:hover:shadow-green-500/50 lg:text-lg lg:hover:cursor-pointer">Escribir por WhatsApp</a>
+            <a :href="wsp" target="_blank" class="titulo p-3 rounded-lg text-black bg-green-500 w-fit  mt-4 lg:mt-0 lg:self-auto transition duration-300 lg:hover:bg-green-400 lg:hover:scale-105 lg:hover:shadow-lg lg:hover:shadow-green-500/50 lg:text-lg lg:hover:cursor-pointer">Escribir por WhatsApp</a>
 
             <div class="flex items-center justify-center gap-10">
                     <a href="https://www.instagram.com/lavaautos.alem/" target="_blank" class="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 transition duration-300 lg:hover:-translate-y-1 lg:hover:border-green-400 lg:hover:shadow-lg lg:hover:shadow-green-500/30">

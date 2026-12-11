@@ -63,7 +63,7 @@ export const packs = [
       "Pulido de ópticas y cera líquida",
     ],
     recomendado: [
-      "Tu auto tiene marcas, rayas finas u opacidad",
+      "Tu auto tiene marcas, rayas profundas u opacidad",
       "Querés el mejor resultado posible en la pintura",
       "Vas a vender el auto o lo querés renovar",
     ],
